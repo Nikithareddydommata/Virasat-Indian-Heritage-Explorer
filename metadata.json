@@ -1,0 +1,8 @@
+{
+  "name": "Virasat - Indian Heritage Explorer",
+  "description": "Discover the rich history of India, translate ancient manuscripts, and locate heritage sites with AI-powered insights and mapping.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
